@@ -1,0 +1,40 @@
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    h1{
+        color: greenyellow;
+    }
+
+    p{
+
+    }
+
+    button{
+
+    }
+    img{
+        width: 200px;
+    }
+
+}
+
+.show{
+    display: flex;
+}
+
+.hude{
+    display: none;
+}
+
+.cont{
+    width: 200px;
+    height: 200px;
+    background-image: url("https://live.staticflickr.com/65535/53139164308_2cef314ee8_h.jpg");
+    background-size: cover;
+    background-position: center;
+}
